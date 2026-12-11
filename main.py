@@ -1,6 +1,11 @@
 import os
 
-ENTRY = "Read the file before you edit it, write down what you changed, and when unsure ask once instead of guessing twice."
+PARTS = [
+    "Read the file before you edit it, write down ",
+    "what you changed, and when unsure ask once ",
+    "instead of guessing twice.",
+]
+ENTRY = "".join(PARTS)
 
 
 def emit_entry():
